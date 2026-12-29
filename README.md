@@ -1,6 +1,6 @@
 # Dart Trainer
 
-A darts training application for Windows with history and statistics. It works without an account, and the Autodarts cameras are optional. The application itself is in Polish.
+A darts training application for Windows with history and statistics. It works without an account, and cameras are optional. The application is in English, and you can switch it to Polish in the settings.
 
 ## How to install
 
@@ -8,13 +8,13 @@ A darts training application for Windows with history and statistics. It works w
 2. Under "Assets", download the file whose name starts with **Dart-Trainer-Setup** and ends with **.exe**. You do not need the other files, including "Source code".
 3. Run the downloaded file. If Windows shows a blue warning window, click **More info** and then **Run anyway**. The warning appears because the application has no digital signature.
 4. Click **Install**, and **Finish** at the end.
-5. When you start it for the first time, enter your name and choose how darts are recorded: by hand or by the Autodarts cameras.
+5. When you start it for the first time, enter your name and choose how darts are recorded: by hand or by USB cameras around the board.
 
 You need 64-bit Windows 10 or 11. Administrator rights are not required.
 
 ## How to update
 
-In the application, click **Sprawdź aktualizacje** ("Check for updates") in the lower left corner. Your trainings, profiles and settings are kept.
+In the application, click **Check for updates** in the lower left corner. Your trainings, profiles and settings are kept.
 
 ## Your data
 
